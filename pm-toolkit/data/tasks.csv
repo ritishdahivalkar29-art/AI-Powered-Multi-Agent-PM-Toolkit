@@ -1,0 +1,7 @@
+id,title,desc,status,list,labels,due,owner,planned_hours,actual_hours,planned_cost,actual_cost,project
+T001,Build API,core endpoints,In Progress,Dev,Backend,2025-11-10,Alex,40,20,4000,2100,Apollo
+T002,UI polish,final touches,Blocked,Design,Frontend,2025-11-03,Maya,24,6,2400,600,Apollo
+T003,QA pass,smoke + regressions,Not Started,QA,Ops,2025-11-18,Mina,32,0,3200,0,Orion
+T004,Data pipeline,ETL fixes,Done,Analytics,Analytics,2025-10-29,Sam,50,55,5000,5700,Apollo
+T005,Auth screens,login + signup,In Progress,Dev,"Frontend,Security",2025-11-15,Alex,36,18,3600,1900,Orion
+T006,Vendor contract,legal review,Blocked,Ops,Ops,2025-11-05,Priya,12,4,1200,450,Apollo
